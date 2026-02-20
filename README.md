@@ -1,0 +1,1 @@
+# Intelligent-AAC-Assistant-Using-CV-and-TTS-for-Autism-and-Non-verbal-People
